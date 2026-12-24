@@ -9,6 +9,13 @@
 </p>
 <p align="center"><b>打开网页或微信小程序，快速找到需要的工具</b></p>
 
+<p align="center">
+  <img src="readme-images/mini-program.png" width="360" alt="工具箱掉落了微信小程序码" />
+</p>
+<p align="center"><b>微信扫一扫，即可打开工具箱掉落了小程序</b></p>
+
+<p align="center"><a href="https://wanwans.bond/">PC端工具箱掉落了官网</a></p>
+
 ## 亮点
 
 - **工具丰富**：覆盖图片、视频、PDF、Word、生活计算、健康管理、趣味娱乐和趣味测评。
