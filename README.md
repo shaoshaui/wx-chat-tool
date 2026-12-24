@@ -4,9 +4,6 @@
 
 支持微信小程序、H5 和 PC 网页端。
 
-<p align="center">
-  <img src="readme-images/mobile-home.webp" width="280" alt="小程序首页" />
-</p>
 <p align="center"><b>打开网页或微信小程序，快速找到需要的工具</b></p>
 
 <p align="center">
@@ -14,6 +11,7 @@
 </p>
 <p align="center"><b>微信扫一扫，即可打开工具箱掉落了小程序</b></p>
 
+<p align="center"><img src="readme-images/desktop-home.webp" width="560" alt="PC 首页" /></p>
 <p align="center"><a href="https://wanwans.bond/">PC端工具箱掉落了官网</a></p>
 
 ## 亮点
@@ -33,7 +31,12 @@
   <img src="readme-images/mobile-search.webp" width="280" alt="搜索页面" />
 </p>
 
-<p align="center"><img src="readme-images/desktop-home.webp" width="560" alt="PC 首页" /></p>
+<p align="center">
+  <img src="readme-images/image-remove-watermark.webp" width="220" alt="图片去水印页面" />
+  <img src="readme-images/bmi.webp" width="220" alt="BMI 页面" />
+  <img src="readme-images/id-photo.webp" width="220" alt="证件照页面" />
+  <img src="readme-images/social-energy.webp" width="220" alt="E 人 I 人浓度测试页面" />
+</p>
 
 ## 工具目录
 
@@ -109,6 +112,8 @@
 🚀 持续更新，不断解锁更多实用功能。
 
 ❤️ 让每一个小工具，都能解决一个小问题。
+
+喜欢的话可以打赏一下作者！
 
 <p align="center">
   <img src="readme-images/about-wechat-pay.jpg" width="220" alt="微信支付支持二维码" />
