@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>工具箱掉落了 · 今天收藏，明天少搜一遍。</title><meta name="description" content="二次元风格工具箱、去水印、证件照制作、图片压缩、图片改尺寸、图片加水印、PDF转Word、股市工具、长图拼接、二维码生成、视频压缩、黄历查询、单位换算、房贷计算器、工资计算器、日期计算。"><meta property="og:type" content="website">
+  <meta property="og:title" content="工具箱掉落了">
+  <meta property="og:description" content="今天收藏，明天少搜一遍。">
+</head>
+<body>
+  <div id="app"></div>
+  <script>
+    // Keep previously shared hash routes working after switching to clean URLs.
+    const normalizeLegacyRoute = initialLoad => {
+      if (location.pathname !== '/') return
+      const oldRoute = location.hash.match(/^#(\/(?:(?:pages|packages)(?:\/[\w-]+)+)?)(\?[^#]*)?$/)
+      if (!oldRoute) return
+      const route = oldRoute[1] + (oldRoute[2] || location.search)
+      if (initialLoad || route === location.pathname + location.search) history.replaceState(history.state, '', route)
+      else location.replace(route)
+    }
+    normalizeLegacyRoute(true)
+    window.addEventListener('hashchange', () => normalizeLegacyRoute(false))
+  </script>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,511 @@
+[
+  {
+    "id": "finance",
+    "name": "财务社保",
+    "tools": [
+      {
+        "id": "mortgage",
+        "title": "房贷计算器",
+        "description": "估算月供与还款明细",
+        "glyph": "home",
+        "tone": "blue",
+        "keywords": [
+          "贷款",
+          "买房",
+          "月供"
+        ]
+      },
+      {
+        "id": "salary",
+        "title": "工资计算器",
+        "description": "估算税后到手工资",
+        "glyph": "wallet",
+        "tone": "violet",
+        "keywords": [
+          "税",
+          "个税",
+          "薪资"
+        ]
+      },
+      {
+        "id": "retirement-pension",
+        "title": "养老金估算器",
+        "description": "估算退休后的每月养老金",
+        "glyph": "savings",
+        "tone": "green",
+        "keywords": [
+          "养老",
+          "社保"
+        ]
+      },
+      {
+        "id": "retirement-age",
+        "title": "退休年龄计算器",
+        "description": "按出生年月推算退休时间",
+        "glyph": "event_repeat",
+        "tone": "cyan",
+        "keywords": [
+          "退休",
+          "社保"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily",
+    "name": "日常计算",
+    "tools": [
+      {
+        "id": "converter",
+        "title": "单位换算",
+        "description": "长度、面积、重量快速换算",
+        "glyph": "swap_horiz",
+        "tone": "cyan",
+        "keywords": [
+          "单位",
+          "公斤"
+        ]
+      },
+      {
+        "id": "ruler",
+        "title": "校准尺子",
+        "description": "校准屏幕，测量更准确",
+        "glyph": "straighten",
+        "tone": "amber",
+        "keywords": [
+          "屏幕尺子",
+          "测量"
+        ]
+      },
+      {
+        "id": "price-compare",
+        "title": "比价计算器",
+        "description": "换算单位价格，轻松比价",
+        "glyph": "calculate",
+        "tone": "amber",
+        "keywords": [
+          "购物",
+          "单价"
+        ]
+      },
+      {
+        "id": "date-diff",
+        "title": "日期间隔计算器",
+        "description": "计算日期间隔或推算日期",
+        "glyph": "calendar_month",
+        "tone": "pink",
+        "keywords": [
+          "天数",
+          "日历"
+        ]
+      },
+      {
+        "id": "shelf-life",
+        "title": "商品保质期计算器",
+        "description": "计算到期日和剩余天数",
+        "glyph": "shopping_bag",
+        "tone": "violet",
+        "keywords": [
+          "到期",
+          "有效期"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "image",
+    "name": "图片处理",
+    "tools": [
+      {
+        "id": "document-copy",
+        "title": "证件材料复印排版",
+        "description": "多张证件材料排版至 A4",
+        "glyph": "badge",
+        "tone": "blue",
+        "keywords": [
+          "证件照",
+          "打印"
+        ]
+      },
+      {
+        "id": "pindou",
+        "title": "拼豆",
+        "description": "图片转 MARD 拼豆图纸",
+        "glyph": "grid_on",
+        "tone": "pink",
+        "keywords": [
+          "像素",
+          "色号"
+        ]
+      },
+      {
+        "id": "image-compress",
+        "title": "图片压缩",
+        "description": "减小图片体积，节省空间",
+        "glyph": "image",
+        "tone": "cyan",
+        "keywords": [
+          "照片",
+          "缩小"
+        ]
+      },
+      {
+        "id": "long-image",
+        "title": "长图拼接",
+        "description": "多张图拼成一张长图",
+        "glyph": "photo_library",
+        "tone": "violet",
+        "keywords": [
+          "合并",
+          "截图"
+        ]
+      },
+      {
+        "id": "image-resize",
+        "title": "图片改尺寸",
+        "description": "裁成指定尺寸，可选 JPG 或 PNG",
+        "glyph": "zoom_out_map",
+        "tone": "blue",
+        "keywords": [
+          "裁剪",
+          "像素"
+        ]
+      },
+      {
+        "id": "nine-grid",
+        "title": "九宫格切图",
+        "description": "一键切成朋友圈九宫格",
+        "glyph": "grid_on",
+        "tone": "pink",
+        "keywords": [
+          "分割",
+          "朋友圈"
+        ]
+      },
+      {
+        "id": "qrcode",
+        "title": "二维码生成",
+        "description": "将内容转换成二维码",
+        "glyph": "qr_code_2",
+        "tone": "amber",
+        "keywords": [
+          "扫码",
+          "链接"
+        ]
+      },
+      {
+        "id": "image-watermark",
+        "title": "图片加水印",
+        "description": "为证件与材料图添加用途水印",
+        "glyph": "auto_fix_high",
+        "tone": "violet",
+        "keywords": [
+          "照片",
+          "标记"
+        ]
+      },
+      {
+        "id": "image-remove-watermark",
+        "title": "图片去水印",
+        "description": "自动识别边缘水印，一键修复",
+        "glyph": "auto_awesome",
+        "tone": "violet",
+        "keywords": [
+          "去水印",
+          "移除水印",
+          "图片处理"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "video",
+    "name": "视频处理",
+    "tools": [
+      {
+        "id": "video-watermark",
+        "title": "去水印",
+        "description": "粘贴视频或图集分享链接",
+        "glyph": "movie",
+        "tone": "violet",
+        "keywords": [
+          "去水印",
+          "去水印",
+          "解析",
+          "下载",
+          "图集",
+          "分享链接"
+        ]
+      },
+      {
+        "id": "video-compress",
+        "title": "视频压缩",
+        "description": "压缩本地视频，减小体积",
+        "glyph": "video_library",
+        "tone": "pink",
+        "keywords": [
+          "减小",
+          "文件"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "health",
+    "name": "生活健康",
+    "tools": [
+      {
+        "id": "bmi",
+        "title": "BMI 计算",
+        "description": "评估体重与身高的比例",
+        "glyph": "monitor_weight",
+        "tone": "blue",
+        "keywords": [
+          "体重",
+          "身高",
+          "健康"
+        ]
+      },
+      {
+        "id": "bmr",
+        "title": "基础代谢率",
+        "description": "估算每日基础消耗",
+        "glyph": "local_fire_department",
+        "tone": "pink",
+        "keywords": [
+          "热量",
+          "卡路里"
+        ]
+      },
+      {
+        "id": "pelvic-floor",
+        "title": "盆底肌训练",
+        "description": "10 分钟渐进收缩和放松",
+        "glyph": "timer",
+        "tone": "green",
+        "keywords": [
+          "盆底肌",
+          "缩肛",
+          "凯格尔",
+          "提肛",
+          "Kegel",
+          "控尿"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "life",
+    "name": "生活辅助",
+    "tools": [
+      {
+        "id": "relationship",
+        "title": "亲戚关系计算器",
+        "description": "快速查亲戚称呼",
+        "glyph": "family_restroom",
+        "tone": "pink",
+        "keywords": [
+          "家庭",
+          "称谓"
+        ]
+      },
+      {
+        "id": "choice-helper",
+        "title": "选择困难助手",
+        "description": "犹豫时随机帮你做决定",
+        "glyph": "casino",
+        "tone": "blue",
+        "keywords": [
+          "随机",
+          "选择",
+          "转盘"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "invest",
+    "name": "理财计算",
+    "tools": [
+      {
+        "id": "compound",
+        "title": "复利 / 定投计算器",
+        "description": "估算复利增长与定投结果",
+        "glyph": "trending_up",
+        "tone": "green",
+        "keywords": [
+          "投资",
+          "收益",
+          "利息"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stocks",
+    "name": "股市工具",
+    "tools": [
+      {
+        "id": "trade",
+        "title": "随便算算",
+        "description": "估算一笔买卖的费用与盈亏",
+        "glyph": "trending_up",
+        "tone": "cyan",
+        "keywords": [
+          "股票",
+          "手续费",
+          "买入",
+          "卖出"
+        ]
+      },
+      {
+        "id": "daytrade",
+        "title": "做T收益计算",
+        "description": "计算做 T 差价、交易费用与净收益",
+        "glyph": "calculate",
+        "tone": "blue",
+        "keywords": [
+          "做T",
+          "做",
+          "T",
+          "T+0",
+          "手续费",
+          "差价"
+        ]
+      },
+      {
+        "id": "add-position",
+        "title": "补仓成本计算",
+        "description": "比较补仓前后的持仓数量和每股成本",
+        "glyph": "add",
+        "tone": "green",
+        "keywords": [
+          "补仓",
+          "加仓",
+          "持仓",
+          "成本"
+        ]
+      },
+      {
+        "id": "reduce-position",
+        "title": "减仓成本计算",
+        "description": "测算减仓净回款和剩余持仓成本",
+        "glyph": "payments",
+        "tone": "violet",
+        "keywords": [
+          "减仓",
+          "卖出",
+          "持仓",
+          "成本"
+        ]
+      },
+      {
+        "id": "limits",
+        "title": "涨跌板推演",
+        "description": "查看连续涨停或跌停的价格与市值",
+        "glyph": "calendar_month",
+        "tone": "pink",
+        "keywords": [
+          "涨跌板",
+          "涨停",
+          "跌停",
+          "推演",
+          "复利"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "business",
+    "name": "经营测算",
+    "tools": [
+      {
+        "id": "restaurant",
+        "title": "餐饮投资计算器",
+        "description": "估算开店成本与回本周期",
+        "glyph": "restaurant",
+        "tone": "amber",
+        "keywords": [
+          "餐饮开店",
+          "盈亏",
+          "店铺"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cards",
+    "name": "棋牌记账",
+    "tools": [
+      {
+        "id": "poker-ledger",
+        "title": "打牌记账",
+        "description": "记录牌局，自动结算",
+        "glyph": "receipt_long",
+        "tone": "violet",
+        "keywords": [
+          "麻将",
+          "记录",
+          "账单"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fun",
+    "name": "生活娱乐",
+    "tools": [
+      {
+        "id": "zodiac",
+        "title": "星座计算器",
+        "description": "按生日查询十二星座",
+        "glyph": "auto_awesome",
+        "tone": "violet",
+        "keywords": [
+          "生日",
+          "星座"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "public",
+    "name": "民生服务",
+    "tools": [
+      {
+        "id": "national-service-platform",
+        "title": "国家政务服务平台",
+        "description": "政务服务、证照和办事入口",
+        "glyph": "account_balance",
+        "tone": "amber",
+        "keywords": [
+          "官方",
+          "政务"
+        ]
+      },
+      {
+        "id": "social-security-card",
+        "title": "电子社保卡",
+        "description": "查询社保与电子凭证",
+        "glyph": "badge",
+        "tone": "pink",
+        "keywords": [
+          "社保",
+          "医保"
+        ]
+      },
+      {
+        "id": "service-12333",
+        "title": "12333",
+        "description": "人社服务查询与办理入口",
+        "glyph": "support_agent",
+        "tone": "cyan",
+        "keywords": [
+          "社保",
+          "电话",
+          "人社"
+        ]
+      }
+    ]
+  }
+]

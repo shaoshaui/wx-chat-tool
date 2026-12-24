@@ -1,0 +1,59 @@
+page, body {
+  --p-main:#327eff;
+  --p-weak:#e7efff;
+  --s-1:#eff4ff;
+  --s-1-weak:#eef5ff;
+  --c-33:#172449;
+  --c-66:#485985;
+  --radius-card:18px;
+  --radius-control:12px;
+  --shadow-card:0 6px 20px rgba(73,111,211,.10);
+  margin:0;
+  background:#eef5ff;
+  color:#172449;
+  font-family: "Inter", -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+view, text, input, textarea, button, scroll-view { box-sizing:border-box; }
+input, textarea { min-width:0; }
+.shell { height:100vh; display:flex; flex-direction:column; }
+.shell .page-scroll { flex:1; height:0; min-height:0; background:linear-gradient(177deg,#edf4ff,#f8faff 40%,#f0f3fc); }
+.shell .page { padding-bottom:calc(24px + env(safe-area-inset-bottom)); }
+.shell .card { border-radius:18px; box-shadow:0 5px 16px rgba(73,111,211,.08); border-color:#ecf0fb; }
+.shell .calc-btn, .shell .primary-btn, .shell .main-btn, .shell .action-btn.is-primary, .gold-primary {
+  color:#fff;
+  background:linear-gradient(180deg,#39c9ee,#367cf8 56%,#5957f7);
+  border:0;
+  border-radius:999px;
+  box-shadow:0 5px 13px rgba(63,117,245,.22);
+  font-weight:700;
+  text-align:center;
+}
+.gold-primary {
+  /* Keep white text when the platform styles disabled or loading buttons. */
+  color:#fff !important;
+  min-height:44px;
+  padding:11px 18px;
+}
+
+.daily-page > .gold-primary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 44px;
+  height: 44px;
+  margin: 16px 0 0;
+  padding: 0 18px;
+  line-height: 20px;
+}
+.daily-page > .gold-primary::after { border: 0; }
+.shell .calc-btn:active, .gold-primary:active { opacity:.8; }
+.gold-card { padding:15px; background:rgba(255,255,255,.93); border:1px solid #eff2fc; border-radius:18px; box-shadow:0 5px 16px rgba(70,103,186,.09); }
+.gold-muted { color:#58698f; font-size:12px; line-height:1.6; }
+.gold-empty { padding:44px 18px; text-align:center; color:#65769f; font-size:14px; }
+.gold-tag { display:inline-flex; align-items:center; padding:5px 10px; background:#e8f1ff; color:#2759bf; font-size:11px; border-radius:999px; }
+.gold-field { display:flex; align-items:center; gap:12px; padding:10px 0; min-height:44px; border-bottom:1px solid #eff2f9; }
+.gold-field input { flex:1; text-align:right; color:#1b3977; }
+.gold-textarea { width:100%; min-height:110px; border:1px solid #e7eef9; background:#f8faff; border-radius:12px; padding:12px; font-size:14px; }
+
+.design-example { margin:7px 0 0; font-weight:650; }

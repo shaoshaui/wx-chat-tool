@@ -1,0 +1,415 @@
+[
+  {
+    "id": "images",
+    "name": "图片处理",
+    "art": "images",
+    "color": "#e6fafc",
+    "enabled": true,
+    "sections": [
+      {
+        "id": "image",
+        "name": "图片处理",
+        "tools": [
+          {
+            "id": "document-copy",
+            "name": "证件材料复印排版"
+          },
+          {
+            "id": "image-format",
+            "name": "图片格式转换"
+          },
+          {
+            "id": "id-photo",
+            "name": "证件照制作"
+          },
+          {
+            "id": "collage",
+            "name": "图片拼接"
+          },
+          {
+            "id": "pindou",
+            "name": "拼豆"
+          },
+          {
+            "id": "image-compress",
+            "name": "图片压缩"
+          },
+          {
+            "id": "long-image",
+            "name": "长图拼接"
+          },
+          {
+            "id": "image-resize",
+            "name": "图片改尺寸"
+          },
+          {
+            "id": "nine-grid",
+            "name": "九宫格切图"
+          },
+          {
+            "id": "qrcode",
+            "name": "二维码生成"
+          },
+          {
+            "id": "image-watermark",
+            "name": "图片加水印"
+          },
+          {
+            "id": "image-remove-watermark",
+            "name": "图片去水印"
+          }
+        ]
+      },
+      {
+        "id": "files",
+        "name": "文件工具",
+        "tools": [
+          {
+            "id": "word-pdf",
+            "name": "Word 转 PDF"
+          },
+          {
+            "id": "pdf-images",
+            "name": "PDF 转图片"
+          },
+          {
+            "id": "images-pdf",
+            "name": "图片转 PDF"
+          },
+          {
+            "id": "pdf-merge",
+            "name": "PDF 合并"
+          },
+          {
+            "id": "pdf-split",
+            "name": "PDF 拆分"
+          },
+          {
+            "id": "pdf-word",
+            "name": "PDF 转 Word"
+          },
+          {
+            "id": "ocr",
+            "name": "OCR 图片识字"
+          },
+          {
+            "id": "zip",
+            "name": "文件压缩"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "video",
+    "name": "视频工具",
+    "art": "video",
+    "color": "#efebff",
+    "enabled": true,
+    "sections": [
+      {
+        "id": "video",
+        "name": "视频处理",
+        "tools": [
+          {
+            "id": "video-watermark",
+            "name": "去水印"
+          },
+          {
+            "id": "video-compress",
+            "name": "视频压缩"
+          },
+          {
+            "id": "video-trim",
+            "name": "视频裁剪"
+          },
+          {
+            "id": "video-gif",
+            "name": "视频转 GIF"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "math",
+    "name": "生活计算",
+    "art": "math",
+    "color": "#e8f3ff",
+    "enabled": true,
+    "sections": [
+      {
+        "id": "finance",
+        "name": "财务社保",
+        "tools": [
+          {
+            "id": "mortgage",
+            "name": "房贷计算器"
+          },
+          {
+            "id": "salary",
+            "name": "工资计算器"
+          },
+          {
+            "id": "retirement-pension",
+            "name": "养老金估算器"
+          },
+          {
+            "id": "retirement-age",
+            "name": "退休年龄计算器"
+          }
+        ]
+      },
+      {
+        "id": "daily",
+        "name": "日常计算",
+        "tools": [
+          {
+            "id": "converter",
+            "name": "单位换算"
+          },
+          {
+            "id": "ruler",
+            "name": "校准尺子"
+          },
+          {
+            "id": "price-compare",
+            "name": "比价计算器"
+          },
+          {
+            "id": "date-diff",
+            "name": "日期间隔计算器"
+          },
+          {
+            "id": "shelf-life",
+            "name": "商品保质期计算器"
+          },
+          {
+            "id": "bonus",
+            "name": "年终奖计算器"
+          },
+          {
+            "id": "tax",
+            "name": "个税计算器"
+          },
+          {
+            "id": "fund",
+            "name": "公积金计算器"
+          }
+        ]
+      },
+      {
+        "id": "business",
+        "name": "经营测算",
+        "tools": [
+          {
+            "id": "restaurant",
+            "name": "餐饮投资计算器"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daily",
+    "name": "日常工具",
+    "art": "daily",
+    "color": "#eef0ff",
+    "enabled": true,
+    "sections": [
+      {
+        "id": "life",
+        "name": "生活辅助",
+        "tools": [
+          {
+            "id": "relationship",
+            "name": "亲戚关系计算器"
+          },
+          {
+            "id": "choice-helper",
+            "name": "选择困难助手"
+          },
+          {
+            "id": "calendar",
+            "name": "万年历"
+          },
+          {
+            "id": "timer",
+            "name": "倒计时"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "health",
+    "name": "健康助手",
+    "art": "health-icon",
+    "color": "#fff0f4",
+    "enabled": true,
+    "sections": [
+      {
+        "id": "health",
+        "name": "生活健康",
+        "tools": [
+          {
+            "id": "bmi",
+            "name": "BMI 计算"
+          },
+          {
+            "id": "bmr",
+            "name": "基础代谢率"
+          },
+          {
+            "id": "pelvic-floor",
+            "name": "盆底肌训练"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "finance",
+    "name": "理财 / 股市",
+    "art": "finance",
+    "color": "#fff2e7",
+    "enabled": false,
+    "sections": [
+      {
+        "id": "invest",
+        "name": "理财计算",
+        "tools": [
+          {
+            "id": "compound",
+            "name": "复利 / 定投计算器"
+          }
+        ]
+      },
+      {
+        "id": "stocks",
+        "name": "股市工具",
+        "tools": [
+          {
+            "id": "trade",
+            "name": "随便算算"
+          },
+          {
+            "id": "daytrade",
+            "name": "做T收益计算"
+          },
+          {
+            "id": "add-position",
+            "name": "补仓成本计算"
+          },
+          {
+            "id": "reduce-position",
+            "name": "减仓成本计算"
+          },
+          {
+            "id": "limits",
+            "name": "涨跌板推演"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fun",
+    "name": "趣味娱乐",
+    "art": "fun",
+    "color": "#f0e9ff",
+    "enabled": true,
+    "sections": [
+      {
+        "id": "cards",
+        "name": "棋牌记账",
+        "tools": [
+          {
+            "id": "poker-ledger",
+            "name": "打牌记账"
+          }
+        ]
+      },
+      {
+        "id": "fun",
+        "name": "生活娱乐",
+        "tools": [
+          {
+            "id": "zodiac",
+            "name": "星座计算器"
+          },
+          {
+            "id": "wheel",
+            "name": "幸运大转盘"
+          },
+          {
+            "id": "grid-lottery",
+            "name": "九宫格抽奖"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "service",
+    "name": "民生服务",
+    "art": "service",
+    "color": "#e9f3ff",
+    "enabled": true,
+    "sections": [
+      {
+        "id": "public",
+        "name": "民生服务",
+        "tools": [
+          {
+            "id": "national-service-platform",
+            "name": "国家政务服务平台"
+          },
+          {
+            "id": "social-security-card",
+            "name": "电子社保卡"
+          },
+          {
+            "id": "service-12333",
+            "name": "12333"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "assessment",
+    "name": "趣味测评",
+    "art": "glyph-auto_awesome-violet",
+    "color": "#ede8ff",
+    "enabled": true,
+    "sections": [
+      {
+        "id": "assessment",
+        "name": "趣味测评",
+        "tools": [
+          {
+            "id": "spring-personality",
+            "name": "测测你的过年聚会人格"
+          },
+          {
+            "id": "personality-color",
+            "name": "测测你的性格主导色"
+          },
+          {
+            "id": "social-energy",
+            "name": "E 人 I 人浓度测试"
+          },
+          {
+            "id": "jung-archetype",
+            "name": "测测你的荣格心理原型"
+          },
+          {
+            "id": "romance-energy",
+            "name": "恋爱脑浓度测试"
+          }
+        ]
+      }
+    ]
+  }
+]

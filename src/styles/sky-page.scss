@@ -1,0 +1,63 @@
+.dashboard.sky-page, .shell.sky-page {
+  --sky-page-background: linear-gradient(180deg, #367ffa, #81c5fd 125px, #e4efff 280px, #f7f8fe 530px);
+  background: var(--sky-page-background);
+}
+
+.dashboard.sky-page--category, .dashboard.sky-page--assessment {
+  --sky-page-background: linear-gradient(180deg, #d0edff, #ebf6ff 230px, #f7f8fe 570px);
+}
+
+.shell.sky-page--health {
+  --sky-page-background: linear-gradient(180deg, #9ed2ff, #dfedff 185px, #f2f7ff 295px, #f9faff 550px);
+}
+
+.shell.sky-page--planet {
+  --sky-page-background: linear-gradient(180deg, #d8edff, #eef4ff 290px, #f7f8fe 560px);
+}
+
+.shell.sky-page > .page-scroll {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+}
+
+.castle-banner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  min-height: 240rpx;
+  padding: 15px 16px;
+  border-radius: 20px;
+  background: radial-gradient(ellipse at 94% 21%, #a5e5ff, transparent 70%),
+    linear-gradient(123deg, #effbff, #d2eeff 58%, #d6dfff);
+  box-shadow: inset 0 1px 2px #fff;
+}
+
+.castle-banner__image {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 52%;
+  height: 100%;
+}
+
+.castle-banner__title, .castle-banner__description {
+  display: block;
+  position: relative;
+  max-width: 70%;
+}
+
+.castle-banner__title {
+  color: #152452;
+  font-size: 22px;
+  font-weight: 850;
+}
+
+.castle-banner__description {
+  margin-top: 5px;
+  color: #3d6197;
+  font-size: 12px;
+  line-height: 1.4;
+}

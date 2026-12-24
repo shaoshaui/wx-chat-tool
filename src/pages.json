@@ -1,0 +1,193 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        // #ifdef H5
+        "navigationBarTitleText": "工具箱掉落了 · 今天收藏，明天少搜一遍。"
+        // #endif
+      }
+    },
+    {
+      "path": "pages/search/search"
+    },
+    {
+      "path": "pages/coming-soon/coming-soon"
+    },
+    {
+      "path": "pages/profile/index"
+    },
+    {
+      "path": "pages/category/index"
+    }
+  ],
+  "subPackages": [
+    {
+      "root": "packages/tools",
+      "pages": [
+        {
+          "path": "guide/guide"
+        },
+        {
+          "path": "image-compress/image-compress"
+        },
+        {
+          "path": "image-resize/image-resize"
+        },
+        {
+          "path": "image-watermark/image-watermark"
+        },
+        {
+          "path": "image-remove-watermark/image-remove-watermark"
+        },
+        {
+          "path": "long-image/long-image"
+        },
+        {
+          "path": "nine-grid/nine-grid"
+        },
+        {
+          "path": "qrcode/qrcode"
+        },
+        {
+          "path": "video-compress/video-compress"
+        },
+        {
+          "path": "pelvic-floor/pelvic-floor"
+        },
+        {
+          "path": "bmi/bmi"
+        },
+        {
+          "path": "bmr/bmr"
+        },
+        {
+          "path": "mortgage/mortgage"
+        },
+        {
+          "path": "salary/salary"
+        },
+        {
+          "path": "retirement-pension/retirement-pension"
+        },
+        {
+          "path": "retirement-age/retirement-age"
+        },
+        {
+          "path": "compound/compound"
+        },
+        {
+          "path": "converter/converter"
+        },
+        {
+          "path": "price-compare/price-compare"
+        },
+        {
+          "path": "date-diff/date-diff"
+        },
+        {
+          "path": "shelf-life/shelf-life"
+        },
+        {
+          "path": "zodiac/zodiac"
+        },
+        {
+          "path": "choice-helper/choice-helper"
+        },
+        {
+          "path": "restaurant/restaurant"
+        },
+        {
+          "path": "relationship/relationship"
+        },
+        {
+          "path": "ruler/ruler"
+        },
+        {
+          "path": "poker-ledger/poker-ledger"
+        },
+        {
+          "path": "pindou/pindou"
+        }
+      ]
+    },
+    {
+      "root": "packages/document-copy",
+      "pages": [
+        {
+          "path": "index/index"
+        }
+      ]
+    },
+    {
+      "root": "packages/office",
+      "pages": [
+        {
+          "path": "index"
+        },
+        {
+          "path": "id-photo"
+        }
+      ]
+    },
+    {
+      "root": "packages/daily",
+      "pages": [
+        {
+          "path": "index"
+        },
+        {
+          "path": "lottery"
+        },
+        {
+          "path": "assessment"
+        },
+        {
+          "path": "assessment-list"
+        },
+        {
+          "path": "assessment-history"
+        },
+        {
+          "path": "prize-pools"
+        }
+      ]
+    },
+    {
+      "root": "packages/watermark",
+      "pages": [
+        {
+          "path": "index"
+        },
+        {
+          "path": "result"
+        },
+        {
+          "path": "records"
+        },
+        {
+          "path": "help"
+        }
+      ]
+    },
+    {
+      "root": "packages/stock",
+      "pages": [
+        {
+          "path": "index"
+        }
+      ]
+    }
+  ],
+  "globalStyle": {
+    "navigationStyle": "custom",
+    // #ifdef H5
+    "navigationBarTitleText": "工具箱掉落了 · 今天收藏，明天少搜一遍。",
+    // #endif
+    // #ifndef H5
+    "navigationBarTitleText": "今天收藏，明天少搜一遍。",
+    // #endif
+    "backgroundColor": "#eff5ff"
+  },
+  "lazyCodeLoading": "requiredComponents"
+}

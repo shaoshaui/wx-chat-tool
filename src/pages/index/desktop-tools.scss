@@ -1,0 +1,22 @@
+// Import from the H5 App style so direct tool links also get the desktop layout.
+@media (min-width: 1024px) {
+  uni-page:is([data-page^='packages/'], [data-page='pages/profile/index']) {
+    .tool-nav__inner {
+      max-width: 960px;
+      margin-inline: auto;
+    }
+
+    // Keep the ruler and training plot unchanged: they measure the full viewport.
+    &:not([data-page='packages/tools/ruler/ruler'], [data-page='packages/tools/pelvic-floor/pelvic-floor']) {
+      .shell > uni-scroll-view.page-scroll .uni-scroll-view-content > :is(
+        .page, .workbench, .daily-page, .stock-page, .profile-page,
+        .wm-hero, .wm-content, .help-body, .record-body, .result-body
+      ) {
+        box-sizing: border-box;
+        width: calc(100% - 48px);
+        max-width: 960px;
+        margin-inline: auto;
+      }
+    }
+  }
+}

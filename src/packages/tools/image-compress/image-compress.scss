@@ -1,0 +1,88 @@
+@import '../../../styles/tool-page.scss';
+
+.block {
+  margin-top: 14px;
+}
+
+.custom-row {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.custom-input {
+  flex: 1;
+  min-width: 0;
+}
+
+.unit-row {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+}
+
+.unit-chip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  min-width: 44px;
+  padding: 0 8px;
+}
+
+.sub-setting {
+  margin-top: 10px;
+}
+
+.custom-size-block {
+  margin-top: 10px;
+}
+
+.size-separator {
+  align-self: center;
+  color: var(--c-99, #86909c);
+  font-size: 14px;
+}
+
+.aspect-toggle {
+  display: inline-flex;
+  margin-top: 10px;
+  padding: 7px 10px;
+  border: 1px solid var(--input-border, #dfe3e8);
+  border-radius: var(--radius-8, 8px);
+  color: var(--c-66, #4e5969);
+  font-size: 12px;
+}
+
+.aspect-toggle.is-active {
+  border-color: var(--p-main, #1677ff);
+  color: var(--p-main, #1677ff);
+  background: var(--p-weak, #eaf3ff);
+}
+
+.cancel-link {
+  margin-top: 10px;
+  text-align: center;
+  color: var(--c-66, #4e5969);
+  font-size: 13px;
+}
+
+.result-preview {
+  width: 100%;
+  height: 180px;
+  margin-top: 12px;
+  border-radius: var(--radius-8, 8px);
+  background: var(--s-1-weak, #f5f7fa);
+}
+
+.compress-hero { display:flex; flex-direction:column; justify-content:center; align-items:center; min-height:72px; padding:10px 12px; background:linear-gradient(125deg,#d8f5ffdb,#e6f6ffe8); border:1px solid white; border-radius:16px; margin-bottom:10px; color:#17234c; font-size:16px; font-weight:800; }
+.compress-note { color:#4f669b; font-size:12px; margin-top:4px; font-weight:500; }
+.compress-source-heading { display:flex; align-items:center; justify-content:space-between; margin-bottom:10px; font-size:14px; font-weight:800; }
+.compress-source-heading text + text { color:#52709d; font-size:11px; font-weight:500; }
+.compress-pick { display:flex; align-items:center; gap:9px; min-height:58px; padding:8px 12px; border:1px dashed #b9cdf6; border-radius:12px; background:#f3f7ff; font-size:13px; font-weight:800; }
+.compress-pick-add { display:flex; align-items:center; justify-content:center; width:35px; height:35px; border-radius:10px; background:#e7efff; color:#2c6bea; font-size:20px; }
+.compress-pick view text { display:block; }
+.compress-pick view text + text { margin-top:3px; color:#56719d; font-size:11px; font-weight:500; }
+.compress-example { display:inline-block; margin-top:8px; color:#325eb5; font-size:11px; font-weight:750; }
+.compress-tip { display:block; background:#e2f5fb; color:#205788; padding:8px; border-radius:12px; font-size:11px; }

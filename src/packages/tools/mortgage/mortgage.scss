@@ -1,0 +1,78 @@
+@import '../../../styles/calc-page.scss';
+
+.down-input-row, .year-input-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.quick-down-row, .quick-year-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.schedule-card {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--card-border, #e5e8eb);
+}
+.schedule-title {
+  margin-bottom: 8px;
+  color: var(--c-33, #1f2329);
+  font-size: 14px;
+  font-weight: 700;
+}
+.schedule-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--card-border, #e5e8eb);
+}
+.schedule-period {
+  flex: none;
+  color: var(--c-66, #4e5969);
+  font-size: 13px;
+}
+.schedule-money {
+  color: var(--c-33, #1f2329);
+  font-size: 14px;
+  font-weight: 700;
+  text-align: right;
+}
+.schedule-sub {
+  margin-top: 2px;
+  color: var(--c-99, #86909c);
+  font-size: 11px;
+  text-align: right;
+}
+.decrease-tip {
+  margin-top: 10px;
+  color: var(--c-66, #4e5969);
+  font-size: 13px;
+}
+.down-payment-inline {
+  color: var(--p-main, #1677ff);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.mortgage-intro { display:flex; align-items:center; gap:9px; padding:12px; margin-bottom:10px; border:1px solid white; border-radius:16px; background:linear-gradient(120deg,#f2faffec,#e4edfff0); }
+.mortgage-intro image { flex:none; width:36px; height:36px; }
+.mortgage-intro text { display:block; font-size:15px; font-weight:800; color:#182e61; }
+.mortgage-intro text + text { margin-top:3px; font-size:11px; line-height:1.45; font-weight:500; color:#46608e; }
+.loan-plan .segment-row { flex-wrap:wrap; gap:6px; margin-bottom:9px; }
+.loan-plan .segment-item { flex:none; padding:6px 12px; border-radius:99px; border-color:#e0e9fa; background:#f1f6ff; font-size:11px; }
+.loan-plan .segment-item.is-active { color:#205ff1; background:#e6f0ff; border-color:#a5c6ff; }
+.mortgage-hero { overflow:hidden; position:relative; background:linear-gradient(129deg,#e7f3ff,#d0e4fd 70%,#f5eaff); padding:17px; border-radius:18px; margin-bottom:12px; }
+.mortgage-house { position:absolute; right:5px; top:7px; width:31%; height:94px; }
+.mortgage-hero-label, .mortgage-hero-value { display:block; position:relative; color:#120e60; }
+.mortgage-hero-label { font-size:13px; font-weight:650; }
+.mortgage-hero-value { font-size:29px; font-weight:850; margin-top:7px; }
+.mortgage-totals { position:relative; margin-top:10px; display:flex; flex-wrap:wrap; gap:5px 12px; font-size:11px; color:#283568; }
+.mortgage-breakdown { display:flex; align-items:center; justify-content:space-evenly; min-height:108px; }
+.mortgage-ring { width:90px; height:90px; border-radius:50%; display:flex; align-items:center; justify-content:center; }
+.mortgage-ring view { width:44px; height:44px; border-radius:50%; background:white; }
+.mortgage-legend { display:flex; flex-direction:column; gap:8px; font-size:13px; }
+.legend-dot.principal { color:#9a88ff; }
+.legend-dot.interest { color:#38c5f1; }
+.shell .schedule-toggle { margin:10px 0; }
