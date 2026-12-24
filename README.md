@@ -32,8 +32,12 @@
 </p>
 
 <p align="center">
+  <img src="readme-images/video-watermark.webp" width="220" alt="视频去水印页面" />
   <img src="readme-images/image-remove-watermark.webp" width="220" alt="图片去水印页面" />
   <img src="readme-images/bmi.webp" width="220" alt="BMI 页面" />
+</p>
+
+<p align="center">
   <img src="readme-images/id-photo.webp" width="220" alt="证件照页面" />
   <img src="readme-images/social-energy.webp" width="220" alt="E 人 I 人浓度测试页面" />
 </p>
