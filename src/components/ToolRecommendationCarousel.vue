@@ -5,7 +5,7 @@
         :circular="recommendations.length > 1" :indicator-dots="recommendations.length > 1" :interval="5500"
         indicator-color="rgba(255,255,255,.58)" indicator-active-color="#397cec" aria-label="工具推荐轮播">
         <swiper-item v-for="item in recommendations" :key="item.id">
-          <view class="recommendation-slide" :aria-label="item.title" @tap="open(item.target_path)">
+          <view class="recommendation-slide" :aria-label="item.title">
             <image class="recommendation-cover" :src="coverUrl(item.cover_url)" mode="aspectFill" />
           </view>
         </swiper-item>
@@ -16,21 +16,10 @@
 </template>
 
 <script setup lang="ts">
-import { computed, onMounted } from 'vue'
-import { allTools, toolPathVisible } from '@/utils/gold-catalog'
-import { openAppPage, openTool } from '@/utils/navigate'
-import { coverUrl, loadToolConfig, recommendations as configuredRecommendations } from '@/utils/tool-config'
-
-const recommendations = computed(() => configuredRecommendations.value.filter(item => toolPathVisible(item.target_path)))
+import { onMounted } from 'vue'
+import { coverUrl, loadToolConfig, recommendations } from '@/utils/tool-config'
 
 onMounted(loadToolConfig)
-
-function open(path: string) {
-  if (!/^\/((packages|pages)\/)[^\s]+$/.test(path)) return
-  const tool = allTools.find(entry => entry.path === path)
-  if (tool) openTool(tool)
-  else openAppPage(path)
-}
 </script>
 
 <style scoped>

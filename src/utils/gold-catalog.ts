@@ -179,32 +179,6 @@ export function findTools(query: string) {
   })
 }
 
-function toolRouteKey(url: string) {
-  const [path, query = ''] = url.split('?')
-  const mode = query.split('&').find(pair => /^(mode|tool)=/.test(pair))
-  return mode ? path + '?' + mode : path
-}
-
-const sectionsByRoute = new Map(allTools.filter(tool => tool.path).map(tool => [toolRouteKey(tool.path!), tool.group]))
-const sharedRouteSections: Record<string, string> = {
-  '/packages/daily/assessment-list': 'assessment',
-  '/packages/daily/assessment': 'assessment',
-  '/packages/daily/lottery': 'fun',
-  '/packages/daily/index?mode=wheel': 'fun',
-  '/packages/office/index?mode=id-photo': 'image',
-  '/packages/stock/index': 'stocks',
-  '/packages/watermark/index': 'video',
-  '/packages/watermark/result': 'video',
-  '/packages/tools/guide/guide': 'guide',
-}
-
-export function toolPathVisible(url: string) {
-  const key = toolRouteKey(url)
-  const path = key.split('?')[0]
-  const section = sectionsByRoute.get(key) ?? sharedRouteSections[key] ?? sharedRouteSections[path]
-  const tool = allTools.find(item => item.path && toolRouteKey(item.path) === key)
-  return (!section || sectionVisible(section)) && (!tool || toolVisible(tool.id))
-}
 export function groupedSearch(query: string) {
   const visible = new Set(findTools(query).map(tool => tool.id))
   const sections = query.trim() ? [...searchSections, filesSection, { id: 'guide', name: '使用指南', tools: guides }] : searchSections

@@ -9,7 +9,6 @@ export const timelineShareImage = () => assetUrl('/static/design/share-timeline-
 
 export const shareSpec = () => ({
   title: SHARE_TITLE,
-  path: '/pages/index/index',
   imageUrl: friendShareImage(),
 })
 

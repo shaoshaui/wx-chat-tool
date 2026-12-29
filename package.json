@@ -7,13 +7,13 @@
     "node": ">=20"
   },
   "scripts": {
-    "dev:mp": "uni -p mp-weixin --mode development",
-    "dev:mp:prod": "node scripts/dev-prod.mjs mp-weixin",
-    "build:mp:dev": "node scripts/build-mp.mjs --development",
-    "build:mp": "node scripts/build-mp.mjs",
-    "dev:h5": "uni -p h5 --mode development",
-    "dev:h5:prod": "node scripts/dev-prod.mjs h5",
-    "build:h5": "node scripts/build-h5.mjs",
+    "dev:mp": "node scripts/source-preview.mjs",
+    "dev:mp:prod": "node scripts/source-preview.mjs",
+    "build:mp:dev": "node scripts/source-preview.mjs",
+    "build:mp": "node scripts/source-preview.mjs",
+    "dev:h5": "node scripts/source-preview.mjs",
+    "dev:h5:prod": "node scripts/source-preview.mjs",
+    "build:h5": "node scripts/source-preview.mjs",
     "typecheck": "vue-tsc --noEmit",
     "test": "vitest run"
   },

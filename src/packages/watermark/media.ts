@@ -69,7 +69,6 @@ export function keepResult(result: MediaResult) {
   uni.setStorageSync(historyKey, [result, ...mediaHistory().filter(item => item.source !== result.source)].slice(0, 20))
 }
 export function clearResults() { uni.removeStorageSync(historyKey) }
-export function openResult(id: string) { uni.navigateTo({ url: '/packages/watermark/result?id=' + encodeURIComponent(id) }) }
 export async function downloadMedia(asset: MediaAsset, publicDelivery?: true) {
   if (!(goldApi && publicDelivery ? hostOf(asset.url) : trusted(asset.url))) throw new Error('媒体域名未配置。')
   if (isWeb) {

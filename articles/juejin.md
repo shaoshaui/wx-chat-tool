@@ -6,19 +6,13 @@
 
 ## 图片要上传，视频从分享链接开始
 
-![图片去水印页面](https://raw.githubusercontent.com/shaoshaui/wx-chat-tool/217d113a5100bc8a3a7f07a7c4e517a0e8674440/readme-images/image-remove-watermark.webp)
-
 图片去水印这页，选一张照片 → 开始处理 → 预览并保存。网页端用 `FormData` 和 `fetch` 上传，小程序走 `uni.uploadFile`。两边使用同一个响应格式。拿到结果就展示预览，请求出错就提示重试，没识别到明显水印也有单独的提示。
 
 这里容易踩的坑是把 HTTP 200 当成处理成功。接口返回 `detected: false` 时，前端会提示没识别到明显水印。真正有结果时，才检查图片内容和文件名，显示预览和保存入口。 [查看图片上传与结果处理](https://github.com/shaoshaui/wx-chat-tool/blob/217d113a5100bc8a3a7f07a7c4e517a0e8674440/src/utils/watermark-service.ts)
 
-![视频去水印页面](https://raw.githubusercontent.com/shaoshaui/wx-chat-tool/217d113a5100bc8a3a7f07a7c4e517a0e8674440/readme-images/video-watermark.webp)
-
 视频这页让用户直接粘贴整段分享文案。服务读取其中的链接，再把结果按视频或图片返回。前端遇到视频就显示播放器，遇到图集就给出图片预览。没有找到可用媒体时，页面会把解析失败说明白。来源页只提供带水印版本时，结果页会标出来。对前端来说，能告诉用户卡在哪一步，比统一弹一个「处理失败」更管用。 [查看媒体结果的处理逻辑](https://github.com/shaoshaui/wx-chat-tool/blob/217d113a5100bc8a3a7f07a7c4e517a0e8674440/src/packages/watermark/media.ts)
 
 ## 测完想「叫朋友来测」，链接得跳对地方
-
-![E 人 I 人浓度测试页面](https://raw.githubusercontent.com/shaoshaui/wx-chat-tool/217d113a5100bc8a3a7f07a7c4e517a0e8674440/readme-images/social-energy.webp)
 
 做 E 人 I 人浓度测试时，我更在意答完那一刻。看到结果，通常最想说的是「你也做一下，看咱俩会不会一样」。如果朋友点开分享卡片却回到首页，还要再搜一遍测评名称，这份兴趣多半就在路上耗完了。
 
@@ -27,8 +21,6 @@
 这里还有一个可以复用的小做法。页面用本地题库算出结果，先展示报告，再提交记录。保存遇到网络问题时，答题结果仍然可看，存档失败会单独提示。 [查看答题、分享与存档](https://github.com/shaoshaui/wx-chat-tool/blob/217d113a5100bc8a3a7f07a7c4e517a0e8674440/src/packages/daily/assessment.vue)
 
 ## 两张证件图排成 A4，最容易弄混的是尺寸
-
-![证件材料复印排版页面](https://raw.githubusercontent.com/shaoshaui/wx-chat-tool/217d113a5100bc8a3a7f07a7c4e517a0e8674440/readme-images/document-copy.webp)
 
 身份证正反面放在同一张 A4 上，手机里看着挺简单，开发时得分清三件事。A4 纸是 **210 × 297 毫米**，导出图片按 **200 DPI** 计算像素，PDF 用 **pt** 定页面大小。预览可以随着窗口变窄，导出照样按纸张规格走。
 
@@ -44,12 +36,8 @@
 
 ## 在线体验与前端源码
 
-![工具箱掉落了 PC 首页](https://raw.githubusercontent.com/shaoshaui/wx-chat-tool/217d113a5100bc8a3a7f07a7c4e517a0e8674440/readme-images/desktop-home.webp)
-
 电脑上可以先试图片去水印，手里有分享文案也可以试试视频入口。 [PC端工具箱掉落了官网](https://wanwans.bond/)
 
 GitHub 上公开了前端源码。在线去水印和测评存档需要服务接口，体验完整流程可以用官网或微信小程序。 [GitHub 前端仓库](https://github.com/shaoshaui/wx-chat-tool/tree/main)
 
-微信搜索 **工具箱掉落了**，或扫一扫下方小程序码。
-
-![工具箱掉落了小程序码](https://raw.githubusercontent.com/shaoshaui/wx-chat-tool/217d113a5100bc8a3a7f07a7c4e517a0e8674440/readme-images/mini-program.png)
+微信搜索 **工具箱掉落了**。

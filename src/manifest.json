@@ -5,11 +5,7 @@
   "versionCode": "100",
   "transformPx": false,
   "h5": {
-    "title": "工具箱掉落了 · 今天收藏，明天少搜一遍。",
-    "router": {
-      "mode": "history",
-      "base": "/"
-    }
+    "title": "工具箱掉落了 · 今天收藏，明天少搜一遍。"
   },
   "mp-weixin": {
     "appid": "",

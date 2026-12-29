@@ -6,12 +6,6 @@
 
 <p align="center"><b>打开网页或微信小程序，快速找到需要的工具</b></p>
 
-<p align="center">
-  <img src="readme-images/mini-program.png" width="360" alt="工具箱掉落了微信小程序码" />
-</p>
-<p align="center"><b>微信扫一扫，即可打开工具箱掉落了小程序</b></p>
-
-<p align="center"><img src="readme-images/desktop-home.webp" width="560" alt="PC 首页" /></p>
 <p align="center"><a href="https://wanwans.bond/">PC端工具箱掉落了官网</a></p>
 
 ## 亮点
@@ -22,25 +16,6 @@
 - **证件照工具**：支持去背、换底色、规格选择、查看大图和排版打印。
 - **去水印工具**：支持视频分享链接解析和图片去水印。
 - **分包加载**：微信小程序按工具模块拆分，进入工具时按需加载。
-
-## 界面预览
-
-<p align="center">
-  <img src="readme-images/mobile-home.webp" width="280" alt="小程序首页" />
-  <img src="readme-images/mobile-category.webp" width="280" alt="分类页面" />
-  <img src="readme-images/mobile-search.webp" width="280" alt="搜索页面" />
-</p>
-
-<p align="center">
-  <img src="readme-images/video-watermark.webp" width="220" alt="视频去水印页面" />
-  <img src="readme-images/image-remove-watermark.webp" width="220" alt="图片去水印页面" />
-  <img src="readme-images/bmi.webp" width="220" alt="BMI 页面" />
-</p>
-
-<p align="center">
-  <img src="readme-images/id-photo.webp" width="220" alt="证件照页面" />
-  <img src="readme-images/social-energy.webp" width="220" alt="E 人 I 人浓度测试页面" />
-</p>
 
 ## 工具目录
 
@@ -71,7 +46,7 @@
 
     wx-chat-tool/
     ├── src/
-    │   ├── pages/               # 首页、分类、搜索、个人中心
+    │   ├── pages/               # 页面辅助组件和样式
     │   ├── packages/            # 日常、文档、办公、股市、工具和去水印分包
     │   ├── components/          # 导航、工具列表、推荐和测评组件
     │   ├── utils/               # 工具目录、分享、埋点和文件处理
@@ -80,20 +55,11 @@
     ├── public/                  # Web 公共资源
     ├── project.config.json      # 微信开发者工具配置
     ├── src/manifest.json        # uni-app 应用配置
-    ├── src/pages.json           # 页面和分包配置
     └── package.json
 
-## 开发
+## 源码预览
 
-需要 Node.js 20 或更高版本。
-
-        npm ci
-    npm run typecheck
-    npm run dev:h5
-
-微信小程序开发使用 `npm run build:mp:dev`，微信开发者工具打开 `dist/dev/mp-weixin`。
-
-生产构建使用 `npm run build:h5` 和 `npm run build:mp`，产物位于 `dist/build/h5` 和 `dist/build/mp-weixin`。
+此仓库提供部分前端源码供阅读。页面路由已移除，开发服务和构建入口已停用。可通过下方的官网入口体验。
 
 ## 在线体验
 
@@ -116,11 +82,3 @@
 🚀 持续更新，不断解锁更多实用功能。
 
 ❤️ 让每一个小工具，都能解决一个小问题。
-
-喜欢的话可以打赏一下作者！
-
-<p align="center">
-  <img src="readme-images/about-wechat-pay.jpg" width="220" alt="微信支付支持二维码" />
-  <img src="readme-images/about-alipay.jpg" width="220" alt="支付宝支持二维码" />
-  <img src="readme-images/about-wechat-official.jpg" width="260" alt="微信公众号二维码" />
-</p>

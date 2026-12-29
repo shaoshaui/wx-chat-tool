@@ -6,19 +6,5 @@
 </head>
 <body>
   <div id="app"></div>
-  <script>
-    // Keep previously shared hash routes working after switching to clean URLs.
-    const normalizeLegacyRoute = initialLoad => {
-      if (location.pathname !== '/') return
-      const oldRoute = location.hash.match(/^#(\/(?:(?:pages|packages)(?:\/[\w-]+)+)?)(\?[^#]*)?$/)
-      if (!oldRoute) return
-      const route = oldRoute[1] + (oldRoute[2] || location.search)
-      if (initialLoad || route === location.pathname + location.search) history.replaceState(history.state, '', route)
-      else location.replace(route)
-    }
-    normalizeLegacyRoute(true)
-    window.addEventListener('hashchange', () => normalizeLegacyRoute(false))
-  </script>
-  <script type="module" src="/src/main.ts"></script>
 </body>
 </html>

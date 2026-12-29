@@ -57,7 +57,7 @@
         </section>
 
         <section v-if="!trimmedQuery && assessmentVisible" class="pc-assessment-panel" aria-label="测评推荐">
-          <AssessmentRecommendations @more="openAssessments" />
+          <AssessmentRecommendations />
         </section>
 
         <section class="pc-catalog" aria-labelledby="pc-catalog-title">
@@ -301,9 +301,6 @@ function clearSearch() {
 function select(tab: Tab) {
   emit('select', tab)
   if (shell.value) shell.value.scrollTop = 0
-}
-function openAssessments() {
-  uni.navigateTo({ url: '/packages/daily/assessment-list' })
 }
 watch(() => props.tab, () => {
   footerCodeOpen.value = false
